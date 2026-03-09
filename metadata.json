@@ -1,0 +1,5 @@
+{
+  "name": "Slide Video Studio",
+  "description": "Convert PDF slides into narrated videos using Gemini AI.",
+  "requestFramePermissions": []
+}
